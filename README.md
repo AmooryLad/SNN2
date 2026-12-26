@@ -1,6 +1,6 @@
 # Neuromorphic Object Detection with Spiking Neural Networks
 
-A hybrid SNN-ANN object detector built on a SEW-ResNet-18 spiking backbone with a YOLOv8-style detection head, trained on COCO 2017. Final-year B.Sc. (Hons) Computer Science thesis project at Asia Pacific University of Technology and Innovation (APU) / De Montfort University Leicester, aligned with **UN SDG 9 (Industry, Innovation and Infrastructure)** through energy-efficient AI.
+A hybrid SNN-ANN object detector built on a SEW-ResNet-18 spiking backbone with a YOLOv8-style detection head, trained on COCO 2017. This provides a reproducible framework to building a spiking neural network on consumer hardware through energy-efficient AI.
 
 **Author**: Ammar Sadik Shaker Attamish 
 
